@@ -39,7 +39,8 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 - 
 
 
-
+- Reviewing past projects from ITP:
+- Medium of Memory: https://github.com/sharellb/music-video-memories
 
 
 
