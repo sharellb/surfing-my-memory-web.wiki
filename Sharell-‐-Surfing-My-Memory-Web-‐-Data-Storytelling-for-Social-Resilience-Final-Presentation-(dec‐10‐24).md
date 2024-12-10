@@ -10,6 +10,14 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 - I also took the 7-week class Medium of Memory where I explored topics of nostalgia including a project that involved combining my past music demos with videos. 
 - My final project [Music Video Memories](https://github.com/sharellb/music-video-memories) explored using the Chrome Developer Tools as an interface for expression and performance that I wanted to continue to explore in combining with this class where I am exploring my personal data and how it relates to specifically to the technology that I've interacted with in my lifetime.
 
+### Inspiration
+- From office hours with Shindy:
+- From John Henry:
+- From the ml5 team:
+- Youtube
+- Pinterest
+- Reddits
+
 
 
 ## Data Resources
@@ -22,12 +30,17 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 
 
 
+## Tools
+### Software
+- **Google Slides**: Picked a template I liked after spending about an hour testing out different ones and now don't have to go through choosing a template every time 
+- Obsidian
+* Created new vault within this repo
 
 
 ## Methodology
 
-
-
+* Sketching
+- 
 - Creating my own organization Algorithms
 - * 
 - Organization
@@ -48,6 +61,7 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 * I learned a lot about myself in this process:
 - I really enjoy researching, looking at data, asking questions, solving problems. It's super fun for me! I'm deciding to lean into that more as I continue to my artistic process. 
 - Recording and observing, I relied heavily on my memory and past self in the form of recordings and video for this project
+
 
 
 ## Questions remaining
