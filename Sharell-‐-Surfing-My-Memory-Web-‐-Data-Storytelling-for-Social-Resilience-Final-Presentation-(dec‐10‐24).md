@@ -1,4 +1,4 @@
-# Sharell -Final Presentation for **Data Storytelling for Social Resilience** presented on 12‐10‐24
+# Sharell -Final Presentation for **Data Storytelling for Memory Making and Social Resilience** presented on 12‐10‐24
 
 ## Surfing My Memory Web
 Short Description: **Surfing My Memory Web** is an interactive musical archive of my memories of growing up on the world wide web.
