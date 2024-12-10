@@ -6,6 +6,9 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 
 
 ## Why this topic?
+- This topic has come up in a few manifestations throughout my time at ITP but I hadn't begun to realize it's form until this semester.
+- I also took the 7-week class Medium of Memory where I explored topics of nostalgia including a project that involved combining my past music demos with videos. 
+- My final project [Music Video Memories](https://github.com/sharellb/music-video-memories) explored using the Chrome Developer Tools as an interface for expression and performance that I wanted to continue to explore in combining with this class where I am exploring my personal data and how it relates to specifically to the technology that I've interacted with in my lifetime.
 
 
 
@@ -22,7 +25,18 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 
 
 ## Methodology
-- Go through system preferences on hardware devices
+
+
+
+- Creating my own organization Algorithms
+- * 
+- Organization
+* A lot of this project involved organization of my data. Below are some notes on what was helpful.
+## Google
+- Challenges: I have different accounts for different emails, I have past emails I no longer have access to (former jobs, and my undergraduate institution)
+
+- Wins:
+- 
 
 
 
