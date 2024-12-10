@@ -38,29 +38,20 @@ Long Description:  **Surfing My Memory Web** is an interactive musical archive o
 
 
 ## Methodology
-
-* Sketching
-- 
+- Sketching
 - Creating my own organization Algorithms
-- * 
 - Organization
-* A lot of this project involved organization of my data. Below are some notes on what was helpful.
-## Google
-- Challenges: I have different accounts for different emails, I have past emails I no longer have access to (former jobs, and my undergraduate institution)
-
-- Wins:
-- 
-
-
+>A lot of this project involved organization of my data. I have different accounts for different emails, I have past emails I no longer have access to (former jobs, and my undergraduate institution)
 - Reviewing past projects from ITP:
-- Medium of Memory: https://github.com/sharellb/music-video-memories
-
+>  Medium of Memory: https://github.com/sharellb/music-video-memories
 
 
 ## What I Learned
 * I learned a lot about myself in this process:
 - I really enjoy researching, looking at data, asking questions, solving problems. It's super fun for me! I'm deciding to lean into that more as I continue to my artistic process. 
 - Recording and observing, I relied heavily on my memory and past self in the form of recordings and video for this project
+
+
 
 
 
